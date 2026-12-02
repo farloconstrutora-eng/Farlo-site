@@ -735,3 +735,9 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
 /* ---------- portfólio (01/12): tópico Sistemas, espaço de print provisório ---------- */
 .work-card__media--ph { display: grid; place-items: center; padding: 1.5rem; background: var(--c-800); border-bottom: 1px solid var(--border); }
 .work-card__ph { margin: 0; max-width: 22ch; text-align: center; color: var(--muted); font-size: .85rem; }
+/* page-nav no celular: uma linha só; se não couber, rola dentro da nav, nunca a página */
+@media (max-width: 40rem) {
+  .page-nav { flex-wrap: nowrap; gap: .5rem; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding: 3px; margin-left: -3px; margin-right: -3px; }
+  .page-nav::-webkit-scrollbar { display: none; }
+  .page-nav .chip3d { flex: none; gap: .35rem; font-size: .9rem; padding: .55rem .9rem; white-space: nowrap; }
+}
