@@ -733,8 +733,14 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
 .works__sub { max-width: 40rem; margin: -.5rem 0 1.75rem; }
 
 /* ---------- portfólio (01/12): tópico Sistemas, espaço de print provisório ---------- */
-.work-card__media--ph { display: grid; place-items: center; padding: 1.5rem; background: var(--c-800); border-bottom: 1px solid var(--border); }
-.work-card__ph { margin: 0; max-width: 22ch; text-align: center; color: var(--muted); font-size: .85rem; }
+.work-card__media--app img { object-position: top left; }
+.work-card__media--crm { position: relative; display: grid; place-items: center; padding: 2rem; border-bottom: 1px solid var(--border); background-color: var(--c-950); background-image: linear-gradient(color-mix(in srgb, var(--border) 45%, transparent) 1px, transparent 1px), linear-gradient(90deg, color-mix(in srgb, var(--border) 45%, transparent) 1px, transparent 1px); background-size: 3rem 3rem; background-position: center; }
+.crm-mark { display: grid; justify-items: center; gap: 1.25rem; padding: 1.75rem 2rem; background: var(--c-950); border: 1px solid var(--border); border-radius: var(--radius); text-align: center; }
+.crm-mark__name { margin: 0; font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem); font-weight: 700; letter-spacing: -.02em; line-height: 1; color: var(--text); }
+.crm-mark__name span { color: var(--lime); }
+.crm-mark__kw { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.25rem; margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: .9rem; }
+.crm-mark__kw li { display: inline-flex; align-items: center; gap: .45rem; }
+.crm-mark__kw li::before { content: ""; width: .35rem; height: .35rem; border-radius: 50%; background: var(--lime); flex: none; }
 /* page-nav no celular: uma linha só; se não couber, rola dentro da nav, nunca a página */
 @media (max-width: 40rem) {
   .page-nav { flex-wrap: nowrap; gap: .5rem; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding: 3px; margin-left: -3px; margin-right: -3px; }
