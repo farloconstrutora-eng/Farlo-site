@@ -731,3 +731,7 @@ body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-in
 .work-card__media--site img { object-position: top center; }
 .works__foot { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; }
 .works__sub { max-width: 40rem; margin: -.5rem 0 1.75rem; }
+
+/* ---------- portfólio (01/12): tópico Sistemas, espaço de print provisório ---------- */
+.work-card__media--ph { display: grid; place-items: center; padding: 1.5rem; background: var(--c-800); border-bottom: 1px solid var(--border); }
+.work-card__ph { margin: 0; max-width: 22ch; text-align: center; color: var(--muted); font-size: .85rem; }
