@@ -27,7 +27,6 @@
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/main.css">
 <link rel="stylesheet" href="css/fx.css">
-<link rel="stylesheet" href="css/home3d.css">
 <script defer src="js/layout.js"></script>
 <script defer src="js/content.js"></script>
 <script defer src="js/vendor/gsap.min.js"></script>
@@ -46,7 +45,6 @@
 <script defer src="js/fx/split.js"></script>
 <script defer src="js/fx/hero.js"></script>
 <script defer src="js/fx/process.js"></script>
-<script defer src="js/home3d.js"></script>
 <script defer src="js/main.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"FARLO","url":"https://farlo.online/","email":"contato@farlo.online","telephone":"+55-62-99261-7854","image":"https://farlo.online/assets/img/og/og-farlo.jpg","sameAs":["https://www.instagram.com/matheus.farlo/"],"description":"A FARLO faz sites, sistemas e automações para negócios que atendem pelo WhatsApp. Juntos ou separados. Site a partir de R$ 499.","inLanguage":"pt-BR"}</script>
 </head>
@@ -55,7 +53,7 @@
 <div class="loader" role="progressbar" aria-label="FARLO" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="loader__mark">FARLO</span><span class="loader__count" data-loader-count>000</span></div>
 <header class="site-header fade-in-on-ready" id="site-header">
   <div class="site-header__inner">
-    <a class="brand" href="index.html" aria-label="FARLO, ir para o início" data-i18n-attr="aria-label:brand.home"><img class="brand__logo" src="assets/img/logo/farlo-logo.svg" width="154" height="32" alt=""><span class="brand__tag" data-i18n="brand.tag">Sites com 3D e sistemas</span></a>
+    <a class="brand" href="index.html" aria-label="FARLO, ir para o início" data-i18n-attr="aria-label:brand.home"><img class="brand__logo" src="assets/img/logo/farlo-logo.svg" width="154" height="32" alt=""><span class="brand__tag" data-i18n="brand.tag">Sites e sistemas</span></a>
     <nav class="site-nav" aria-label="Principal" data-i18n-attr="aria-label:nav.aria"><ul class="site-nav__list"><li><a class="roll" href="index.html" data-i18n="nav.home" aria-current="page"><span class="roll__a">Início</span><span class="roll__b" aria-hidden="true">Início</span></a></li><li><a class="roll" href="pacotes.html" data-i18n="nav.packages"><span class="roll__a">Pacotes</span><span class="roll__b" aria-hidden="true">Pacotes</span></a></li><li><a class="roll" href="portfolio.html" data-i18n="nav.work"><span class="roll__a">Portfólio</span><span class="roll__b" aria-hidden="true">Portfólio</span></a></li><li><a class="roll" href="contato.html" data-i18n="nav.contact"><span class="roll__a">Orçamento</span><span class="roll__b" aria-hidden="true">Orçamento</span></a></li></ul></nav>
     <div class="site-header__tools">
       <div class="lang" role="group" aria-label="Idioma" data-i18n-attr="aria-label:lang.aria"><a class="lang__link" lang="pt-BR" hreflang="pt-BR" href="index.html" data-lang-switch="pt" aria-label="Português" aria-current="true">PT</a><a class="lang__link" lang="en" hreflang="en" href="en/index.html" data-lang-switch="en" aria-label="English">EN</a></div>
@@ -71,40 +69,88 @@
 <div id="smooth-wrapper" data-fx="smooth">
 <div id="smooth-content">
 <main id="main" tabindex="-1">
-<section class="hero hero--3d" id="hero" aria-labelledby="hero-title">
+<section class="hero hero--demo" id="hero" aria-labelledby="hero-title">
   <div class="hero__glow" aria-hidden="true"></div>
   <div class="container hero__top hero__grid">
     <div class="hero__copy">
       <p class="overline hero__label" data-i18n="hero.label">Para negócios que atendem pelo WhatsApp</p>
       <h1 class="display hero__title" id="hero-title" data-fx="split" data-fx-type="lines,chars" data-fx-stagger=".03" data-i18n="hero.title">Site, sistema e automação para quem atende pelo WhatsApp.</h1>
-      <p class="t-lg hero__sub" data-i18n="hero.sub">A FARLO constrói o site que traz o cliente, o sistema que organiza a empresa e as automações que respondem e lembram a equipe. Juntos ou separados.</p>
+      <p class="t-lg hero__sub" data-i18n="hero.sub">A FARLO faz o site que traz o cliente, o sistema que organiza pedidos, estoque e agenda e as automações que respondem e lembram a equipe. Juntos ou separados.</p>
       <div class="hero__actions"><a class="btn btn--wa btn--lg" href="contato.html#form-title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.6a8.4 8.4 0 0 0-7.2 12.7L3.7 20.4l4.2-1.1A8.4 8.4 0 1 0 12 3.6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.2 8.2c.2-.4.5-.4.7-.4h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.4.9 1.3 1.8 2.2 2.2l.6-.5c.2-.1.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .2 0 .5-.4.7-.5.3-1.2.4-1.9.2-2.1-.6-3.8-2.3-4.4-4.4-.2-.7-.1-1.4.2-1.9Z" fill="currentColor"/></svg><span class="btn__text" data-i18n="cta.quote">Faça seu orçamento</span></a><a class="link-arrow" href="pacotes.html"><span data-i18n="hero.link">Ver o que a gente faz</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
     </div>
-    <div class="hero__stage" data-hero3d data-three="js/vendor/three.min.js">
-      <div class="hero__fallback" aria-hidden="true"><img src="assets/img/logo/farlo-logo-stacked.svg" width="628" height="596" alt=""></div>
-      <canvas class="hero__canvas" tabindex="0" role="img" aria-label="Modelo 3D interativo. Arraste para girar." data-i18n-attr="aria-label:hero.3d.aria"></canvas>
-      <div class="hero__chips" role="group" aria-label="Escolha o exemplo" data-i18n-attr="aria-label:hero.3d.group">
-        <button type="button" class="chip3d" data-shape="product" data-cap="Sacola FAWÉ, modelo feito para o site da marca" data-i18n-attr="data-cap:hero.3d.cap.product" aria-pressed="true" data-i18n="hero.3d.product">Produto</button>
-        <button type="button" class="chip3d" data-shape="house" data-cap="Casa de demonstração, modelada pela FARLO" data-i18n-attr="data-cap:hero.3d.cap.house" aria-pressed="false" data-i18n="hero.3d.house">Imóvel</button>
-        <button type="button" class="chip3d" data-shape="space" data-cap="Sala de demonstração, modelada pela FARLO" data-i18n-attr="data-cap:hero.3d.cap.space" aria-pressed="false" data-i18n="hero.3d.space">Ambiente</button>
+    <div class="hero-demo" data-fx="hero-demo" role="img" aria-label="Exemplo ilustrativo: o pedido chega pelo WhatsApp e já aparece no painel, ao lado do site da loja no celular." data-i18n-attr="aria-label:hero.demo.aria">
+      <div class="hd-panel" data-hd="panel">
+        <div class="hd-panel__bar"><span class="hd-dots"><i></i><i></i><i></i></span><span class="hd-panel__app">FARLO · <span data-i18n="hero.demo.app">Painel</span></span></div>
+        <div class="hd-panel__head"><p class="hd-panel__title" data-i18n="hero.demo.panel.title">Pedidos de hoje</p><p class="hd-stock" data-hd="stock"><span class="hd-stock__label" data-i18n="hero.demo.stock.label">Blusa de linho M</span><span class="hd-stock__n" data-hd="stock-count" data-hd-from="16" data-hd-to="14">14</span></p></div>
+        <ul class="hd-orders" data-hd="orders">
+          <li class="hd-order hd-order--new" data-hd="order-new"><span class="hd-order__id">#0128</span><span class="hd-order__who" data-i18n="hero.demo.order.1">Marina · 2 blusas M</span><span class="hd-tag hd-tag--new" data-i18n="hero.demo.status.new">Novo</span></li>
+          <li class="hd-order" data-hd="order"><span class="hd-order__id">#0127</span><span class="hd-order__who" data-i18n="hero.demo.order.2">Paulo · Camisa P</span><span class="hd-tag hd-tag--prep" data-i18n="hero.demo.status.prep">Em preparo</span></li>
+          <li class="hd-order" data-hd="order"><span class="hd-order__id">#0126</span><span class="hd-order__who" data-i18n="hero.demo.order.3">Lia · Vestido G</span><span class="hd-tag hd-tag--done" data-i18n="hero.demo.status.done">Entregue</span></li>
+        </ul>
       </div>
-      <p class="hero__cap" data-hero-cap aria-live="polite" data-i18n="hero.3d.cap.product">Sacola FAWÉ, modelo feito para o site da marca</p>
-      <p class="hero__hint" aria-hidden="true" data-i18n="hero.3d.hint">Arraste para girar</p>
+      <div class="hd-phone" data-hd="phone"><div class="hd-phone__screen"><div class="hd-site" data-hd="site-scroll">
+        <p class="hd-site__nav"><span class="hd-site__logo" data-i18n="hero.demo.site.name">Studio Aurora</span><span class="hd-site__menu"><i></i><i></i></span></p>
+        <div class="hd-site__hero"><p class="hd-site__title" data-i18n="hero.demo.site.title">Moda feminina em Goiânia</p><span class="hd-site__cta"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.6a8.4 8.4 0 0 0-7.2 12.7L3.7 20.4l4.2-1.1A8.4 8.4 0 1 0 12 3.6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.2 8.2c.2-.4.5-.4.7-.4h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.4.9 1.3 1.8 2.2 2.2l.6-.5c.2-.1.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .2 0 .5-.4.7-.5.3-1.2.4-1.9.2-2.1-.6-3.8-2.3-4.4-4.4-.2-.7-.1-1.4.2-1.9Z" fill="currentColor"/></svg><span data-i18n="hero.demo.site.cta">Pedir pelo WhatsApp</span></span></div>
+        <p class="hd-site__item"><span class="hd-site__thumb"></span><span data-i18n="hero.demo.site.item1">Blusa de linho</span></p>
+        <p class="hd-site__item"><span class="hd-site__thumb hd-site__thumb--b"></span><span data-i18n="hero.demo.site.item2">Vestido midi</span></p>
+      </div></div></div>
+      <div class="hd-chat" data-hd="chat"><p class="hd-chat__who"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.6a8.4 8.4 0 0 0-7.2 12.7L3.7 20.4l4.2-1.1A8.4 8.4 0 1 0 12 3.6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.2 8.2c.2-.4.5-.4.7-.4h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.4.9 1.3 1.8 2.2 2.2l.6-.5c.2-.1.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .2 0 .5-.4.7-.5.3-1.2.4-1.9.2-2.1-.6-3.8-2.3-4.4-4.4-.2-.7-.1-1.4.2-1.9Z" fill="currentColor"/></svg><span>Marina</span><span class="hd-chat__time">14:32</span></p><p class="hd-chat__msg" data-i18n="hero.demo.chat.msg">Oi! Quero 2 blusas M, a de linho. Entrega amanhã?</p></div>
+      <p class="hd-flow" data-hd="flow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="hero.demo.flow">Virou pedido</span></p>
+      <p class="hd-note" data-i18n="hero.demo.note">Exemplo ilustrativo: o pedido chega pelo WhatsApp e já aparece no painel.</p>
     </div>
   </div>
 </section>
 
-<div class="strip" aria-hidden="true"><div class="strip__track"><span class="strip__item" data-i18n="strip.1">Sites</span><span class="strip__item" data-i18n="strip.2">Sistemas</span><span class="strip__item" data-i18n="strip.3">Automações</span><span class="strip__item" data-i18n="strip.4">Estoque e caixa</span><span class="strip__item" data-i18n="strip.5">Agenda</span><span class="strip__item" data-i18n="strip.6">Pedidos</span><span class="strip__item" data-i18n="strip.7">3D</span><span class="strip__item" data-i18n="strip.8">WhatsApp</span><span class="strip__item" data-i18n="strip.1">Sites</span><span class="strip__item" data-i18n="strip.2">Sistemas</span><span class="strip__item" data-i18n="strip.3">Automações</span><span class="strip__item" data-i18n="strip.4">Estoque e caixa</span><span class="strip__item" data-i18n="strip.5">Agenda</span><span class="strip__item" data-i18n="strip.6">Pedidos</span><span class="strip__item" data-i18n="strip.7">3D</span><span class="strip__item" data-i18n="strip.8">WhatsApp</span></div></div>
+<div class="strip" aria-hidden="true"><div class="strip__track"><span class="strip__item" data-i18n="strip.1">Sites</span><span class="strip__item" data-i18n="strip.2">Sistemas</span><span class="strip__item" data-i18n="strip.3">Automações</span><span class="strip__item" data-i18n="strip.4">Estoque e caixa</span><span class="strip__item" data-i18n="strip.5">Agenda</span><span class="strip__item" data-i18n="strip.6">Pedidos</span><span class="strip__item" data-i18n="strip.7">Painel</span><span class="strip__item" data-i18n="strip.8">WhatsApp</span><span class="strip__item" data-i18n="strip.1">Sites</span><span class="strip__item" data-i18n="strip.2">Sistemas</span><span class="strip__item" data-i18n="strip.3">Automações</span><span class="strip__item" data-i18n="strip.4">Estoque e caixa</span><span class="strip__item" data-i18n="strip.5">Agenda</span><span class="strip__item" data-i18n="strip.6">Pedidos</span><span class="strip__item" data-i18n="strip.7">Painel</span><span class="strip__item" data-i18n="strip.8">WhatsApp</span></div></div>
 
 <section class="section portas" id="portas" aria-labelledby="portas-title">
   <div class="container">
     <p class="overline" data-i18n="portas.label">Por onde você quer começar?</p>
     <h2 class="t-3xl" id="portas-title" data-fx="reveal" data-i18n="portas.title">O que mais pesa na sua empresa hoje?</h2>
     <ul class="portas__list" role="list" data-fx="reveal-batch" data-fx-stagger=".08">
-      <li class="panel porta porta--sites"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.5h17v13h-17zM3.5 9h17M6.5 7.25h.01M9 7.25h.01" /></svg><p class="porta__line" data-i18n="portas.1.line">Sites</p><h3 class="porta__title" data-i18n="portas.1.title">Quero mais clientes</h3><p class="muted" data-i18n="portas.1.text">Um site rápido, com 3D quando fizer sentido, para quem pesquisa encontrar você e pedir orçamento.</p><p class="porta__foot"><a class="link-arrow porta__link" href="pacotes.html#sites"><span data-i18n="portas.1.link">Ver sites</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></li>
+      <li class="panel porta porta--sites"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.5h17v13h-17zM3.5 9h17M6.5 7.25h.01M9 7.25h.01" /></svg><p class="porta__line" data-i18n="portas.1.line">Sites</p><h3 class="porta__title" data-i18n="portas.1.title">Quero mais clientes</h3><p class="muted" data-i18n="portas.1.text">Um site rápido, feito para o celular, para quem pesquisa encontrar você e pedir orçamento pelo WhatsApp.</p><p class="porta__foot"><a class="link-arrow porta__link" href="pacotes.html#sites"><span data-i18n="portas.1.link">Ver sites</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></li>
+      <li class="panel porta porta--sys"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 10h7v10h-7zM4 13h7v7H4z" /></svg><p class="porta__line" data-i18n="portas.3.line">Sistemas</p><h3 class="porta__title" data-i18n="portas.3.title">Quero controlar a minha empresa</h3><p class="muted" data-i18n="portas.3.text">Estoque e caixa, pedidos e agenda num lugar só, feitos para a sua rotina.</p><p class="porta__foot"><a class="link-arrow porta__link" href="pacotes.html#sistemas"><span data-i18n="portas.3.link">Ver sistemas</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></li>
       <li class="panel porta porta--auto"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5 13.5h6L10 21l8-10.5h-6z" /></svg><p class="porta__line" data-i18n="portas.2.line">Automações</p><h3 class="porta__title" data-i18n="portas.2.title">Quero parar de perder contato</h3><p class="muted" data-i18n="portas.2.text">Resposta automática no WhatsApp, avisos à equipe e lembretes de retorno para ninguém ficar sem resposta.</p><p class="porta__foot"><a class="link-arrow porta__link" href="pacotes.html#sistemas"><span data-i18n="portas.2.link">Ver automações</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></li>
-      <li class="panel porta porta--sys"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 10h7v10h-7zM4 13h7v7H4z" /></svg><p class="porta__line" data-i18n="portas.3.line">Sistemas</p><h3 class="porta__title" data-i18n="portas.3.title">Quero controlar a minha empresa</h3><p class="muted" data-i18n="portas.3.text">Estoque e caixa, pedidos, agenda e um painel feitos para a sua rotina.</p><p class="porta__foot"><a class="link-arrow porta__link" href="pacotes.html#sistemas"><span data-i18n="portas.3.link">Ver sistemas</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></li>
     </ul>
+  </div>
+</section>
+
+<section class="section sys-home" id="sistemas-home" aria-labelledby="homeauto-title">
+  <div class="container">
+    <div class="sys-home__head">
+      <div><p class="overline" data-i18n="homesys.label">Sistemas e automações</p><h2 class="t-3xl" id="homeauto-title" data-fx="reveal" data-i18n="homesys.title">Chega de controlar a empresa no papel e na planilha</h2></div>
+      <p class="t-lg" data-i18n="homesys.text">Pedidos, estoque, agenda e clientes num sistema feito para a rotina da sua empresa, no celular ou no computador. As tarefas que se repetem todo dia ficam por conta das automações.</p>
+    </div>
+    <ul class="sys-home__list" role="list" data-fx="reveal-batch" data-fx-stagger=".08">
+      <li class="panel niche sys-card"><div class="sys-card__top"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7h17v10h-17zM12 14.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM6.5 10v4M17.5 10v4" /></svg></div><h3 class="panel__title" data-i18n="homesys.1.title">Estoque e caixa</h3><p class="muted" data-i18n="homesys.1.text">Entradas, saídas, aviso quando um item está acabando e o caixa do dia.</p></li>
+      <li class="panel niche sys-card"><div class="sys-card__top"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h10v17l-2.5-1.6L12 20.5l-2.5-1.6L7 20.5zM9.5 8h5M9.5 11.5h5M9.5 15h3" /></svg></div><h3 class="panel__title" data-i18n="homesys.2.title">Pedidos e agenda</h3><p class="muted" data-i18n="homesys.2.text">Do pedido à entrega, com o andamento de cada um. Horários marcados e confirmação para o cliente.</p></li>
+      <li class="panel niche sys-card"><div class="sys-card__top"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5h16M6.5 16v-5M10.5 16V7M14.5 16v-6M18.5 16V5" /></svg></div><h3 class="panel__title" data-i18n="homesys.3.title">Painel da empresa</h3><p class="muted" data-i18n="homesys.3.text">Os números do negócio num lugar só, com login para cada pessoa da equipe.</p></li>
+      <li class="panel niche sys-card"><div class="sys-card__top"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5 13.5h6L10 21l8-10.5h-6z" /></svg></div><h3 class="panel__title" data-i18n="homesys.4.title">Automações do dia a dia</h3><p class="muted" data-i18n="homesys.4.text">Resposta automática no WhatsApp, aviso à equipe a cada contato novo, lembrete de retorno e relatório pronto, sem montar à mão.</p></li>
+      <li class="panel niche sys-card sys-card--soon"><div class="sys-card__top"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16l-6 7.5V19l-4-2v-4.5z" /></svg><span class="chip chip--soon" data-i18n="homesys.5.badge">Em construção</span></div><h3 class="panel__title" data-i18n="homesys.5.title">CRM</h3><p class="muted" data-i18n="homesys.5.text">Cada contato num funil, do primeiro “oi” ao fechamento, com lembrete de retorno. Ainda estamos construindo; sem data de entrega.</p></li>
+      <li class="panel niche sys-card sys-card--soon"><div class="sys-card__top"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5.5h15v10h-8l-4.5 3.5v-3.5h-2.5zM9 10.5h.01M12 10.5h.01M15 10.5h.01" /></svg><span class="chip chip--soon" data-i18n="homesys.6.badge">Em construção</span></div><h3 class="panel__title" data-i18n="homesys.6.title">Atendente de IA</h3><p class="muted" data-i18n="homesys.6.text">Um atendente que responde o cliente no WhatsApp. Em construção, sem data.</p></li>
+    </ul>
+    <div class="sys-home__foot"><p class="muted sys-home__note" data-i18n="homesys.note">Cada sistema é pensado para um negócio. Escopo e valor combinados antes de começar.</p><a class="link-arrow" href="pacotes.html#sistemas"><span data-i18n="homesys.link">Ver sistemas e automações</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  </div>
+</section>
+
+<section class="section site-home" id="sites-home" aria-labelledby="homesite-title">
+  <div class="container">
+    <div class="site-home__head">
+      <div><p class="overline" data-i18n="homesite.label">Sites</p><h2 class="t-3xl" id="homesite-title" data-fx="reveal" data-i18n="homesite.title">Um site que leva o cliente direto ao seu WhatsApp</h2></div>
+      <p class="t-lg" data-i18n="homesite.text">Quem pesquisa encontra o que você faz, vê seus trabalhos e pede orçamento em um toque. Feito para abrir leve no celular, mesmo com sinal fraco.</p>
+    </div>
+    <div class="site-home__grid">
+      <div class="panel site-home__inc"><h3 class="panel__title" data-i18n="homesite.inc">O que vem em todo site</h3><ul class="ticks" role="list"><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="offer.f1">Página única com rolagem</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="offer.f2">Apresentação e sobre a empresa</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="offer.f3">Seus serviços ou produtos</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="offer.f4">Galeria com seus trabalhos e link para o Instagram</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="offer.f5">Contato e botão de WhatsApp</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="offer.f6">Funciona no celular e no computador</span></li><li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="homesite.inc7">Endereço registrado no nome da sua empresa</span></li></ul></div>
+      <div class="site-home__extras"><p class="site-home__extras-text" data-i18n="homesite.extras">Adicionais: mais páginas, animações, visualização 3D. Valores a combinar.</p><a class="link-arrow" href="portfolio.html#work-3d-title"><span data-i18n="homesite.extras.link">Ver a casa em 3D no Portfólio</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="link-arrow" href="pacotes.html#sites"><span data-i18n="homepack.more">Ver preço e adicionais</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    </div>
+    <h3 class="overline site-home__work-title" data-i18n="homesite.work">Feito pela FARLO</h3>
+    <p class="site-home__work-text muted" data-i18n="homesite.work.text">Veja como ficam sites e sistemas que a FARLO já fez.</p>
+    <ul class="works__list site-home__works" role="list" data-fx="reveal-batch" data-fx-stagger=".08">
+      <li class="panel work-card"><div class="work-card__media work-card__media--site"><img src="assets/img/work/italo-nanais-site.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Página inicial do site de Ítalo Nanais, tatuador de black &amp; grey" data-i18n-attr="alt:work.3.alt"></div><div class="work-card__body"><p class="overline" data-i18n="work.3.tag">Site institucional</p><h3 class="work-card__title" data-i18n="work.3.title">Ítalo Nanais</h3><p class="work-card__foot"><a class="link-arrow" href="portfolio.html#sites"><span data-i18n="homesite.card.link">Ver no Portfólio</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div></li>
+      <li class="panel work-card"><div class="work-card__media work-card__media--app"><img src="assets/img/work/farlo-estoque-caixa.webp" width="1120" height="840" loading="lazy" decoding="async" alt="Tela do caixa do FARLO Estoque, com produtos e total da venda, em dados fictícios" data-i18n-attr="alt:work.4.alt"></div><div class="work-card__body"><p class="overline" data-i18n="work.4.tag">Sistema de estoque e caixa</p><h3 class="work-card__title" data-i18n="work.4.title">FARLO Estoque</h3><p class="work-card__foot"><a class="link-arrow" href="portfolio.html#sistemas"><span data-i18n="homesite.card.link">Ver no Portfólio</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div></li>
+      <li class="panel work-card"><div class="work-card__media work-card__media--crm" aria-hidden="true"><div class="crm-mark"><p class="crm-mark__name">FARLO <span>CRM</span></p><ul class="crm-mark__kw" role="list"><li data-i18n="work.5.kw1">Contatos</li><li data-i18n="work.5.kw2">Negócios</li><li data-i18n="work.5.kw3">Tarefas</li><li data-i18n="work.5.kw4">Finanças</li></ul></div></div><div class="work-card__body"><p class="overline" data-i18n="work.5.tag">CRM para pequenas empresas</p><h3 class="work-card__title" data-i18n="work.5.title">FARLO CRM</h3><p class="work-card__foot"><a class="link-arrow" href="portfolio.html#sistemas"><span data-i18n="homesite.card.link">Ver no Portfólio</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div></li>
+    </ul>
+    <p class="site-home__more"><a class="link-arrow" href="portfolio.html"><span data-i18n="homesite.work.link">Ver exemplos no Portfólio</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
   </div>
 </section>
 
@@ -114,40 +160,10 @@
     <h2 class="t-3xl" id="niches-title" data-fx="reveal" data-i18n="niches.title">Se o seu cliente chama no WhatsApp, a gente tem o que fazer.</h2>
     <ul class="niches__list niches__list--4" role="list" data-fx="reveal-batch" data-fx-stagger=".08">
       <li class="panel niche"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5 5.5 4h13L20 9.5M4 9.5h16M4 9.5a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0M5.5 12.5V20h13v-7.5M10 20v-4.5h4V20" /></svg><h3 class="panel__title" data-i18n="niches.1.title">Lojas e distribuidoras</h3><p class="muted" data-i18n="niches.1.text">Controle de estoque e caixa num só lugar e um site para o cliente ver o que você vende.</p></li>
-      <li class="panel niche"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7M5.5 9.7V20h13V9.7M10 20v-5h4v5" /></svg><h3 class="panel__title" data-i18n="niches.2.title">Imóveis e empreendimentos</h3><p class="muted" data-i18n="niches.2.text">O cliente entra na casa em 3D antes da visita, e a equipe recebe lembrete para retornar a quem pediu informação.</p></li>
+      <li class="panel niche"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11 12 4l8.5 7M5.5 9.7V20h13V9.7M10 20v-5h4v5" /></svg><h3 class="panel__title" data-i18n="niches.2.title">Imóveis e empreendimentos</h3><p class="muted" data-i18n="niches.2.text">Um site com os imóveis e o botão de WhatsApp em cada um, e um lembrete para a equipe retornar a quem pediu informação.</p></li>
       <li class="panel niche"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v14H4zM4 10h16M8 3.5V7M16 3.5V7M8 14h2M14 14h2M8 17h2" /></svg><h3 class="panel__title" data-i18n="niches.3.title">Saúde, beleza e serviços</h3><p class="muted" data-i18n="niches.3.text">Agenda com confirmação, lembrete para o cliente e resposta automática quando a equipe está ocupada.</p></li>
-      <li class="panel niche"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7.2v9.6L12 21l8-4.2V7.2zM4 7.2l8 4.3 8-4.3M12 11.5V21" /></svg><h3 class="panel__title" data-i18n="niches.4.title">Produtos e indústria</h3><p class="muted" data-i18n="niches.4.text">O cliente gira a peça em 3D, tira a dúvida sozinho e pede o orçamento. Pedidos e estoque ficam organizados no sistema.</p></li>
+      <li class="panel niche"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7.2v9.6L12 21l8-4.2V7.2zM4 7.2l8 4.3 8-4.3M12 11.5V21" /></svg><h3 class="panel__title" data-i18n="niches.4.title">Produtos e indústria</h3><p class="muted" data-i18n="niches.4.text">Um site com o catálogo para o cliente ver e pedir orçamento. Pedidos e estoque ficam organizados no sistema.</p></li>
     </ul>
-  </div>
-</section>
-
-<section class="section demo3d demos" id="residencia" aria-labelledby="res-title">
-  <div class="container">
-    <div class="demo3d__head">
-      <div><p class="overline" data-i18n="res.label">Demonstrações</p><h2 class="t-3xl" id="res-title" data-fx="reveal" data-i18n="res.title">Veja funcionando antes de decidir</h2></div>
-      <p class="t-lg demo3d__text" data-i18n="res.intro">Cada demonstração mostra um exemplo, não um cliente real.</p>
-    </div>
-    <div class="demos__grid">
-      <div class="demos__item demos__item--3d">
-        <h3 class="demos__tag" data-i18n="res.a.tag">Demonstração de site 3D</h3>
-        <p class="muted demos__text" data-i18n="res.text">Gire a casa, entre no térreo e no andar de cima, troque a fachada e o piso, veja de dia e de noite. No seu site, entra o que você vende.</p>
-        <div class="demo3d__frame" data-embed-3d>
-          <img class="demo3d__poster" src="assets/img/residencia-3d.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Casa de dois pavimentos com piscina, em modelo 3D interativo" data-i18n-attr="alt:res.alt">
-          <div class="demo3d__veil">
-            <a class="btn btn--wa btn--lg" href="residencia-3d/index.html" data-embed-activate data-src="residencia-3d/index.html?embed=1" data-title="Residência 3D interativa de demonstração"><span class="btn__text" data-i18n="res.cta">Ativar o 3D interativo</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-            <p class="demo3d__hint" data-i18n="res.hint">O modelo só carrega quando você pedir.</p>
-          </div>
-        </div>
-        <p class="demo3d__foot"><a class="link-arrow" href="residencia-3d/index.html"><span data-i18n="res.full">Abrir em tela cheia</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="muted" data-i18n="res.note">Funciona no celular e no computador. A visualização 3D é um adicional, com valor a combinar.</span></p>
-      </div>
-      <div class="demos__item panel demo-sys">
-        <div class="demo-sys__top"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5h16M6.5 16v-5M10.5 16V7M14.5 16v-6M18.5 16V5" /></svg><span class="chip chip--soon" data-i18n="res.b.badge">Em breve</span></div>
-        <h3 class="demos__tag" data-i18n="res.b.tag">Demonstração de sistema</h3>
-        <p class="demo-sys__title" data-i18n="res.b.title">Um painel de controle com dados de exemplo</p>
-        <p class="muted" data-i18n="res.b.text">Estamos preparando uma demonstração para você clicar e ver como ficam o painel, o estoque e o caixa. Os dados serão de exemplo.</p>
-        <p class="demo-sys__foot"><a class="btn btn--wa " href="contato.html#form-title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.6a8.4 8.4 0 0 0-7.2 12.7L3.7 20.4l4.2-1.1A8.4 8.4 0 1 0 12 3.6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.2 8.2c.2-.4.5-.4.7-.4h.5c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .5-.1.6l-.5.6c.4.9 1.3 1.8 2.2 2.2l.6-.5c.2-.1.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.5c0 .2 0 .5-.4.7-.5.3-1.2.4-1.9.2-2.1-.6-3.8-2.3-4.4-4.4-.2-.7-.1-1.4.2-1.9Z" fill="currentColor"/></svg><span class="btn__text" data-i18n="cta.quote">Faça seu orçamento</span></a></p>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -168,49 +184,13 @@
     <h2 class="overline" id="manifesto-label" data-i18n="manifesto.label">Quem somos</h2>
     <p class="t-2xl manifesto__text" data-fx="split" data-fx-type="words" data-fx-mode="scrub" data-i18n="manifesto.text">A FARLO faz sites, sistemas sob medida e automações para negócios que atendem pelo WhatsApp. Você fala direto com quem constrói. E como a gente entende de tráfego pago, o site já sai pronto para receber anúncio.</p>
   </div>
-</section>
-
-<section class="section services" id="services" aria-labelledby="services-title">
   <div class="container">
-    <p class="overline" data-i18n="services.label">O que a gente entrega</p>
-    <h2 class="t-3xl" id="services-title" data-fx="reveal" data-i18n="services.title">O que vem em todo projeto</h2>
     <ul class="services__list" role="list" data-fx="reveal-batch" data-fx-stagger=".08">
       <li class="service"><h3 class="service__title" data-i18n="services.1.title">Feito para o celular</h3><p class="muted" data-i18n="services.1.text">Site e sistema abrem leves e se leem bem na tela pequena, mesmo com sinal fraco.</p></li>
       <li class="service"><h3 class="service__title" data-i18n="services.2.title">Você fala com quem constrói</h3><p class="muted" data-i18n="services.2.text">Sem intermediário. Quem entende da sua conversa é quem faz o projeto.</p></li>
       <li class="service"><h3 class="service__title" data-i18n="services.3.title">O que é seu fica no seu nome</h3><p class="muted" data-i18n="services.3.text">O endereço do site é registrado em nome da sua empresa.</p></li>
       <li class="service"><h3 class="service__title" data-i18n="services.4.title">Combinado antes de começar</h3><p class="muted" data-i18n="services.4.text">Escopo e valor ficam combinados na conversa, antes de qualquer trabalho.</p></li>
     </ul>
-  </div>
-</section>
-
-<section class="section sys-home" id="sistemas-home" aria-labelledby="homeauto-title">
-  <div class="container">
-    <div class="sys-home__head">
-      <div><p class="overline" data-i18n="homesys.label">Sistemas e automações</p><h2 class="t-3xl" id="homeauto-title" data-fx="reveal" data-i18n="homesys.title">Sua empresa organizada num só lugar</h2></div>
-      <p class="t-lg" data-i18n="homesys.text">Clientes, pedidos, estoque e agenda num sistema feito para a rotina da sua empresa, no celular ou no computador. E as tarefas repetidas ficam por conta das automações.</p>
-    </div>
-    <ul class="sys-home__list" role="list" data-fx="reveal-batch" data-fx-stagger=".08">
-      <li class="panel niche sys-card"><div class="sys-card__top"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7h17v10h-17zM12 14.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM6.5 10v4M17.5 10v4" /></svg></div><h3 class="panel__title" data-i18n="homesys.1.title">Estoque e caixa</h3><p class="muted" data-i18n="homesys.1.text">Entradas, saídas, aviso quando um item está acabando e o caixa do dia.</p></li>
-      <li class="panel niche sys-card"><div class="sys-card__top"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h10v17l-2.5-1.6L12 20.5l-2.5-1.6L7 20.5zM9.5 8h5M9.5 11.5h5M9.5 15h3" /></svg></div><h3 class="panel__title" data-i18n="homesys.2.title">Pedidos e agenda</h3><p class="muted" data-i18n="homesys.2.text">Do pedido à entrega, com o andamento de cada um. Horários e confirmação para o cliente.</p></li>
-      <li class="panel niche sys-card"><div class="sys-card__top"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5h16M6.5 16v-5M10.5 16V7M14.5 16v-6M18.5 16V5" /></svg></div><h3 class="panel__title" data-i18n="homesys.3.title">Painel da empresa</h3><p class="muted" data-i18n="homesys.3.text">Os números do negócio num lugar só, com login para cada pessoa da equipe.</p></li>
-      <li class="panel niche sys-card"><div class="sys-card__top"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 5 13.5h6L10 21l8-10.5h-6z" /></svg></div><h3 class="panel__title" data-i18n="homesys.4.title">Automações do dia a dia</h3><p class="muted" data-i18n="homesys.4.text">Resposta automática no WhatsApp, avisos à equipe, lembretes de retorno e relatórios sem montar à mão.</p></li>
-      <li class="panel niche sys-card sys-card--soon"><div class="sys-card__top"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16l-6 7.5V19l-4-2v-4.5z" /></svg><span class="chip chip--soon" data-i18n="homesys.5.badge">Em construção</span></div><h3 class="panel__title" data-i18n="homesys.5.title">CRM</h3><p class="muted" data-i18n="homesys.5.text">Cada contato num funil, do primeiro “oi” ao fechamento, com lembrete de retorno. Ainda estamos construindo; sem data de entrega.</p></li>
-      <li class="panel niche sys-card sys-card--soon"><div class="sys-card__top"><svg class="niche__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5.5h15v10h-8l-4.5 3.5v-3.5h-2.5zM9 10.5h.01M12 10.5h.01M15 10.5h.01" /></svg><span class="chip chip--soon" data-i18n="homesys.6.badge">Em construção</span></div><h3 class="panel__title" data-i18n="homesys.6.title">Atendente de IA</h3><p class="muted" data-i18n="homesys.6.text">Um atendente que responde o cliente no WhatsApp. Em construção, sem data.</p></li>
-    </ul>
-    <div class="sys-home__foot"><p class="muted sys-home__note" data-i18n="homesys.note">Cada sistema é pensado para um negócio. Escopo e valor combinados antes de começar.</p><a class="link-arrow" href="pacotes.html#sistemas"><span data-i18n="homesys.link">Ver sistemas e automações</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-  </div>
-</section>
-
-<section class="section packs" id="packs" aria-labelledby="packs-title">
-  <div class="container">
-    <p class="overline" data-i18n="packs.label">Preço</p>
-    <h2 class="t-3xl" id="packs-title" data-fx="reveal" data-i18n="homepack.title">Por onde começar</h2>
-    <ul class="pack-grid" role="list" data-fx="reveal-batch" data-fx-stagger=".08">
-      <li class="panel pack-sum"><h3 class="panel__title" data-i18n="homepack.1.title">Site básico</h3><p class="muted" data-i18n="homepack.1.text">Página única com rolagem, seus serviços, contato e botão de orçamento. A partir de R$ 499.</p></li>
-      <li class="panel pack-sum"><h3 class="panel__title" data-i18n="homepack.2.title">Adicionais</h3><p class="muted" data-i18n="homepack.2.text">Mais páginas, visualização 3D, animações e outros. Valores a combinar.</p></li>
-      <li class="panel pack-sum"><h3 class="panel__title" data-i18n="homepack.3.title">Sistemas e automações</h3><p class="muted" data-i18n="homepack.3.text">Sob medida para a sua empresa. Escopo e valor combinados antes de começar.</p></li>
-    </ul>
-    <p class="packs__more"><a class="link-arrow" href="pacotes.html#sites"><span data-i18n="homepack.more">Ver preço e adicionais</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
   </div>
 </section>
 
@@ -232,6 +212,19 @@
   </div>
 </section>
 
+<section class="section packs" id="packs" aria-labelledby="packs-title">
+  <div class="container">
+    <p class="overline" data-i18n="packs.label">Preço</p>
+    <h2 class="t-3xl" id="packs-title" data-fx="reveal" data-i18n="homepack.title">Por onde começar</h2>
+    <ul class="pack-grid" role="list" data-fx="reveal-batch" data-fx-stagger=".08">
+      <li class="panel pack-sum"><h3 class="panel__title" data-i18n="homepack.1.title">Site básico</h3><p class="muted" data-i18n="homepack.1.text">Página única com rolagem, seus serviços, contato e botão de orçamento. A partir de R$ 499.</p></li>
+      <li class="panel pack-sum"><h3 class="panel__title" data-i18n="homepack.2.title">Adicionais</h3><p class="muted" data-i18n="homepack.2.text">Mais páginas, animações, visualização 3D e outros. Valores a combinar.</p></li>
+      <li class="panel pack-sum"><h3 class="panel__title" data-i18n="homepack.3.title">Sistemas e automações</h3><p class="muted" data-i18n="homepack.3.text">Sob medida para a sua empresa. Escopo e valor combinados antes de começar.</p></li>
+    </ul>
+    <p class="packs__more"><a class="link-arrow" href="pacotes.html#sites"><span data-i18n="homepack.more">Ver preço e adicionais</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+  </div>
+</section>
+
 <section class="section faq" id="faq" aria-labelledby="faq-title">
   <div class="container faq__grid">
     <div><p class="overline" data-i18n="faq.label">Perguntas frequentes</p><h2 class="t-3xl" id="faq-title" data-fx="reveal" data-i18n="faq.title">O que toda empresa pergunta</h2></div>
@@ -242,8 +235,6 @@
       <details class="faq__item"><summary class="faq__q"><span data-i18n="faq.4.q">O domínio fica no meu nome?</span></summary><p class="faq__a muted" data-i18n="faq.4.a">Sim. O endereço é registrado no nome da sua empresa.</p></details>
       <details class="faq__item"><summary class="faq__q"><span data-i18n="faq.5.q">E se eu quiser mudar alguma coisa?</span></summary><p class="faq__a muted" data-i18n="faq.5.a">Pode pedir ajustes quantas vezes quiser. Cada rodada de ajuste é cobrada à parte, com o valor combinado na conversa.</p></details>
       <details class="faq__item"><summary class="faq__q"><span data-i18n="faq.6.q">Vocês fazem anúncios?</span></summary><p class="faq__a muted" data-i18n="faq.6.a">Não. A FARLO entrega o site preparado para medição. A configuração fica com quem cuida do seu tráfego.</p></details>
-      <details class="faq__item"><summary class="faq__q"><span data-i18n="faq.7.q">O 3D deixa o site pesado?</span></summary><p class="faq__a muted" data-i18n="faq.7.a">Não. O modelo só carrega quando o visitante pede e é otimizado para abrir rápido, inclusive no celular.</p></details>
-      <details class="faq__item"><summary class="faq__q"><span data-i18n="faq.8.q">Preciso ter o modelo 3D pronto?</span></summary><p class="faq__a muted" data-i18n="faq.8.a">Não. A FARLO modela para você. Combinamos na conversa o que modelar, e o custo e o prazo dependem do modelo.</p></details>
       <details class="faq__item"><summary class="faq__q"><span data-i18n="faq.9.q">O sistema funciona no celular?</span></summary><p class="faq__a muted" data-i18n="faq.9.a">Sim. Site e sistema funcionam no celular e no computador.</p></details>
       <details class="faq__item"><summary class="faq__q"><span data-i18n="faq.10.q">O CRM e o atendente de IA já estão prontos?</span></summary><p class="faq__a muted" data-i18n="faq.10.a">Ainda não. Os dois estão em construção, sem data de entrega. Sistemas sob medida, como estoque e caixa, pedidos e agenda, e automações do dia a dia já podem ser combinados com a gente.</p></details>
     </div>
